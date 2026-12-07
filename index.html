@@ -39,7 +39,14 @@ a{color:var(--qr)}
 .top{position:sticky;top:0;z-index:5;background:var(--sign);color:#fff}
 .top .wrap{padding-top:10px;padding-bottom:8px}
 .top h1{font-size:17px;font-weight:700;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.top h1 small{font:500 13px var(--num);opacity:.85;letter-spacing:.04em}
+
+.lockbtn{flex:none;border:1px solid rgba(255,255,255,.5);background:none;color:#fff;border-radius:999px;font:700 12px var(--body);padding:3px 11px;cursor:pointer}
+.lockbtn.open{background:var(--exit);color:#111;border-color:var(--exit)}
+.lockform{margin-top:8px;font-size:13px}
+.lockform div{display:flex;gap:6px;margin-top:4px}
+.lockform input{flex:1;min-width:0;font:16px var(--body);padding:7px 10px;border-radius:8px;border:0;background:#fff;color:#111}
+.lockform button{border:0;border-radius:8px;background:var(--exit);color:#111;font:700 14px var(--body);padding:0 16px;cursor:pointer}
+.lockform p{margin:4px 0 0;min-height:1.2em;color:#ffd9d9}
 .days{display:flex;gap:6px;overflow-x:auto;padding:8px 0 4px;scrollbar-width:none}
 .days::-webkit-scrollbar{display:none}
 .days button{flex:none;border:0;border-radius:8px;background:rgba(255,255,255,.14);color:#fff;padding:5px 10px 6px;min-width:58px;font:inherit;line-height:1.2;cursor:pointer;text-align:center}
@@ -50,7 +57,12 @@ a{color:var(--qr)}
 </style>
 <header class="top">
   <div class="wrap">
-    <h1>東京關西搭車指引 <small>2026.12.09 – 12.18</small></h1>
+    <h1>東京關西搭車指引 <button type="button" id="lockbtn" class="lockbtn" hidden>解鎖完整版</button></h1>
+    <form id="lockform" class="lockform" hidden>
+      <label for="pw">輸入密碼，顯示民宿地址和預約編號</label>
+      <div><input id="pw" type="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false"><button type="submit">解鎖</button></div>
+      <p id="lockmsg" role="status"></p>
+    </form>
     <nav class="days" id="days" aria-label="選擇日期">
       <button data-d="d09"><b>12/09</b><span>三 抵達</span></button>
       <button data-d="d10"><b>12/10</b><span>四 東京</span></button>
@@ -161,8 +173,8 @@ a{color:var(--qr)}
     <li class="step"><div class="t">13:30<small>左右</small></div><div class="b">
       <span class="kind">走路</span><h3>三軒茶屋站 → 民宿</h3>
       <span class="ex">北口 B</span>
-      <p>出站後開地圖走 9–12 分。民宿在世田谷区三宿一帶，完整地址看訂房確認信，貼進 Google 地圖導航。</p>
-      <div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=三軒茶屋駅+北口B">三軒茶屋站北口 B 地圖</a></div>
+      <p data-priv="addr">出站後開地圖走 9–12 分。民宿在世田谷区三宿一帶，完整地址看訂房確認信，貼進 Google 地圖導航。</p>
+      <div class="links" data-priv="map"><a href="https://www.google.com/maps/search/?api=1&amp;query=三軒茶屋駅+北口B">三軒茶屋站北口 B 地圖</a></div>
     </div></li>
     <li class="step alt"><div class="t">備案</div><div class="b">
       <span class="kind">行李太多時</span><h3>澀谷改搭計程車到民宿</h3>
@@ -393,7 +405,7 @@ a{color:var(--qr)}
     <li class="step"><div class="t">11:30</div><div class="b">
       <span class="kind">搭車</span><h3>嵯峨野 6 號 小火車龜岡 → 小火車嵯峨 11:56</h3>
       <p>打開 email 憑證裡的連結，顯示 E-ticket 畫面，在改札口給站員看。不用換紙票。車廂和座位寫在 E-ticket 上。</p>
-      <p>預約編號在確認信裡，信件標題有「嵯峨野トロッコ列車」。</p>
+      <p data-priv="res1">預約編號在確認信裡，信件標題有「嵯峨野トロッコ列車」。</p>
       <div class="pay"><span class="qr">手機 E-ticket</span><span class="pd">已付款 ¥880／人</span></div>
       <p class="warn">只能用手機出示，印出來的紙不收。開啟時可能要輸入一次性密碼，所以手機要有網路、收得到信。</p>
       <p class="tip">行程寫「從竹林北側進入」。若想少走路，可在前一站「トロッコ嵐山」11:53 下車，出站就是竹林北口；想先吃午餐就坐到終點嵯峨。</p>
@@ -614,7 +626,7 @@ th{font-size:12px;color:var(--mute);font-weight:700}
 
   <div class="tk"><span class="when">12/14 11:30</span><h3>3. 嵯峨野小火車（已購）</h3>
     <p>亀岡駅 → 嵯峨駅／嵐山駅，嵯峨野 6 號，成人 2 張。</p>
-    <p>預約編號和憑證連結都在確認信裡。</p>
+    <p data-priv="res2">預約編號和憑證連結都在確認信裡。</p>
     <ul><li>用法：打開確認信裡的憑證連結 → 顯示 E-ticket → 在小火車龜岡站改札給站員看。不用換票。</li><li>只收手機畫面，不收列印。開啟時可能要一次性密碼。</li><li>座位號碼在 E-ticket 上，兩人是否相鄰先看一下。</li></ul>
     <label class="chk"><input type="checkbox" id="c4">在台灣先試開過憑證連結，確認看得到車次和座位</label>
     <label class="chk"><input type="checkbox" id="c5">確認信加星號／釘選，當天找得到</label>
@@ -675,7 +687,7 @@ th{font-size:12px;color:var(--mute);font-weight:700}
   <div class="ph"><div class="zh">我用 Smart EX 預約了新幹線，改札過不去。</div><div class="ja">スマートEXで予約しています。改札を通れません。</div></div>
   <div class="ph"><div class="zh">我想加值 Suica。</div><div class="ja">Suica にチャージしたいです。</div></div>
   <div class="ph"><div class="zh">我忘了嗶卡進站／出站，請幫我處理。</div><div class="ja">タッチし忘れました。処理をお願いします。</div></div>
-  <div class="ph"><div class="zh">請到這個地址。（12/09 民宿，同時出示訂房確認信上的地址）</div><div class="ja">この住所まで お願いします。</div></div>
+  <div class="ph"><div class="zh" data-priv="hzh">請到這個地址。（12/09 民宿，同時出示訂房確認信上的地址）</div><div class="ja" data-priv="hja">この住所まで お願いします。</div></div>
   <div class="ph"><div class="zh">請到松葉溫泉 滝の湯。（12/17）</div><div class="ja">松葉温泉 滝の湯 までお願いします。</div></div>
   <div class="ph"><div class="zh">請到關西機場第 1 航廈。（12/18）</div><div class="ja">関西空港 第1ターミナル までお願いします。</div></div>
   <div class="ph"><div class="zh">可以刷卡嗎？</div><div class="ja">クレジットカードは 使えますか？</div></div>
@@ -740,6 +752,37 @@ body:not(.js) .tabs{display:none}
   var start=todayId||store('jp-day')||'d09';
   if(!document.getElementById(start))start='d09';
   showDay(start,false); showView('v-plan');
+  // 完整版：敏感內容以 AES-GCM 加密存放，密碼經 PBKDF2 推導金鑰，在本機解密
+  var ENC=/*ENC*/"ZGO/MifyLudZZxeIBAKpTJWP/wveAaQrledSya1+Ew/egsi412i+v+3W09kfrkDcq0PiQnx+EHEAIDeXqr/5RNic3FX+554EDWxYYfjI9RhyFmgn4CcmdP2FNmVNCJmJ69YZtZoRoOpq+V5lpKC4EsfRa1/rqcNOfNY2zYnHLzTuFlgtFcXWNcT87PwrE70buxR0iGVLRRjoCn8FrCpf4GcR+YHGUBPoFHYPSjJ50D9IbN9w4HMS9HKPEtWu8vpAkRBsndXm2jaPSg+1VUF6zJAj2TAghJOBX5ogY61iOPpMPiHiR7tNyZ+ezzPr+bsh6fXk5xLCWf2b1R8nj892jZoJ3+K2f3HyBdH1OPV4lVkjzKGrK1DJsnMrEKvF9pZJizr/5tDzaXAmhkpVuZ79JlBfkh3b3ZvKa7u/GlhK6+z8cKCwPRqoSb5o6VBLoZRKYDYo7SkirEG4jD4VUTfbyGiDTUAZx60/IA88qn/M3UtwVM0ytUr5KPGEXtpE2lwshsy+4ZnO1VIRrMHbxMs6gtltNBT+erA8po29A9HrZmkUUy0Qxhe03lAhQn0BYWqWp0yx3PnM/M/g+AVm5lnSOobYkYyWj6uC6jAXdkNBcIFctF9UWRhPawxZtKmnLvvNovlFz8uvQQk8MCPdYssU84DSFhwVylA0Q0AUstN5LbZUfadRhnONESUw42WFeMlUZFAo0rYk6w7For35q3cKf7Jb3+pEvRA/SbMYsfY37zniIURewQOyGhd9Po4pCBjYUaAfort6rY6+cAXfA0sHAQJ5N2DFxPxuzmeTubEA7SFbVZqnLZoa5LscO7KRzYXmv/wbjnVSVbIIGeQFsqGuCmEHMewPgR3S5swLIWsbKQ=="/*ENC*/, ITER=600000;
+  var lb=document.getElementById('lockbtn'), lf=document.getElementById('lockform'),
+      pwIn=document.getElementById('pw'), msg=document.getElementById('lockmsg'), unlocked=false;
+  function b64(s){var r=atob(s),a=new Uint8Array(r.length);for(var i=0;i<r.length;i++)a[i]=r.charCodeAt(i);return a;}
+  function decrypt(pw){
+    var raw=b64(ENC), te=new TextEncoder();
+    return crypto.subtle.importKey('raw',te.encode(pw),'PBKDF2',false,['deriveKey']).then(function(k){
+      return crypto.subtle.deriveKey({name:'PBKDF2',salt:raw.slice(0,16),iterations:ITER,hash:'SHA-256'},k,{name:'AES-GCM',length:256},false,['decrypt']);
+    }).then(function(k){
+      return crypto.subtle.decrypt({name:'AES-GCM',iv:raw.slice(16,28)},k,raw.slice(28));
+    }).then(function(buf){return JSON.parse(new TextDecoder().decode(buf));});
+  }
+  function apply(d){
+    document.querySelectorAll('[data-priv]').forEach(function(el){var v=d[el.getAttribute('data-priv')];if(v)el.innerHTML=v;});
+    unlocked=true; lb.textContent='已解鎖'; lb.classList.add('open'); lf.hidden=true;
+  }
+  function tryUnlock(pw,quiet){
+    if(!quiet)msg.textContent='解鎖中…';
+    return decrypt(pw).then(function(d){apply(d);store('jp-pw',pw);msg.textContent='';},
+      function(){if(!quiet)msg.textContent='密碼不對，再試一次。';else{try{localStorage.removeItem('jp-pw');}catch(e){}}});
+  }
+  if(ENC&&window.crypto&&crypto.subtle){
+    lb.hidden=false;
+    lb.addEventListener('click',function(){
+      if(unlocked){try{localStorage.removeItem('jp-pw');}catch(e){} location.reload();return;}
+      lf.hidden=!lf.hidden; if(!lf.hidden)pwIn.focus();
+    });
+    lf.addEventListener('submit',function(e){e.preventDefault();if(pwIn.value)tryUnlock(pwIn.value,false);});
+    var saved=store('jp-pw'); if(saved)tryUnlock(saved,true);
+  }
   document.querySelectorAll('.chk input').forEach(function(c){
     c.checked=store('jp-'+c.id)==='1';
     c.addEventListener('change',function(){store('jp-'+c.id,c.checked?'1':'0');});
