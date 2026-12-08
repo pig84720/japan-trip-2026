@@ -119,6 +119,7 @@ a{color:var(--qr)}
 .links{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
 .links a{font-size:13px;font-weight:700;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:4px 10px;background:var(--bg)}
 .links a::after{content:" ↗"}
+.links a[href*="/maps/dir/"]::before{content:"導航 ";color:var(--mute);font-weight:500}
 .alt{border-style:dashed}
 .strip{display:flex;flex-wrap:wrap;align-items:center;row-gap:5px;margin-top:8px;font-size:13px}
 .strip span{display:inline-flex;align-items:center}
@@ -229,6 +230,7 @@ a{color:var(--qr)}
       <span class="kind">行李太多時</span><h3>澀谷改搭計程車到民宿</h3>
       <p>改從 JR「新南改札」出站，往 Shibuya Sakura Stage，SAKURA SIDE 1F 有計程車站。把訂房確認信上的日文地址給司機看。</p>
       <div class="pay"><span class="cs">現金</span><span class="cd">信用卡</span><span class="ic">Suica（多數車可）</span></div>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Shibuya+Sakura+Stage+SAKURA+SIDE+タクシー乗り場&amp;travelmode=walking">走到澀谷計程車站</a></div>
     </div></li>
       <li class="step alt"><div class="t">走法 B</div><div class="b">
       <span class="kind">省錢・避開澀谷</span><h3>京成 Access 特急 → 押上 → 半蔵門線直達三軒茶屋</h3>
@@ -344,7 +346,7 @@ a{color:var(--qr)}
         <dl><dt class="ck">確認方向</dt><dd class="ck">月台站名牌上，箭頭指的下一站是「淀屋橋」。寫「心斎橋」就是反方向</dd><dt>方向</dt><dd>梅田・新大阪・箕面萱野 方面</dd><dt>下車</dt><dd>淀屋橋 M17，第 1 站</dd></dl></div>
       <p>出站往北過橋就是中之島，中央公會堂在市役所後面。回程反方向搭 1 站，走路也只要 12 分。</p>
       <div class="pay"><span class="ic">嗶 Suica ¥190</span></div>
-      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=淀屋橋駅&amp;destination=大阪市中央公会堂&amp;travelmode=walking">走到中央公會堂</a></div>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=大阪市中央公会堂&amp;travelmode=walking">走到中央公會堂</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=淀屋橋駅&amp;travelmode=walking">走回淀屋橋站</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=本町駅+大阪&amp;travelmode=walking">直接走回本町</a></div>
     </div></li>
   </ol>
 </section>
@@ -367,7 +369,7 @@ a{color:var(--qr)}
       <span class="kind">走路</span><h3>梅田站 → 梅田藍天大廈</h3>
       <p>全程約 10–15 分，一路往西北：</p><ul><li>御堂筋線「北改札」出站，上到地面往 Grand Front 大阪。</li><li>從 Grand Front 的南館和北館中間往西穿過去。</li><li>過馬路，穿過うめきた公園（Grand Green 大阪）。</li><li>再過一條大馬路「なにわ筋」，兩棟頂部相連的高樓就在眼前。</li></ul>
       <span class="sg">梅田スカイビル</span><span class="sg">空中庭園展望台</span>
-      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=梅田駅+御堂筋線&amp;destination=梅田スカイビル+空中庭園展望台&amp;travelmode=walking">Google 地圖步行導航</a></div>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=梅田スカイビル+空中庭園展望台&amp;travelmode=walking">走到梅田藍天大廈</a></div>
     </div></li>
     <li class="step"><div class="t">16:50</div><div class="b">
       <span class="kind">入場</span><h3>空中庭園展望台</h3>
@@ -380,6 +382,7 @@ a{color:var(--qr)}
         <dl><dt class="ck">確認方向</dt><dd class="ck">月台站名牌上，箭頭指的下一站是「淀屋橋」。寫「中津」就是反方向</dd><dt>方向</dt><dd>なんば・天王寺・なかもず 方面</dd><dt>下車</dt><dd>本町，第 2 站</dd></dl></div>
       <p class="warn">梅田有三個長得很像的地鐵站：御堂筋線「梅田」、谷町線「東梅田」、四つ橋線「西梅田」。你只搭紅色 M 的「梅田」。</p>
       <div class="pay"><span class="ic">嗶 Suica ¥190</span></div>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=御堂筋線+梅田駅&amp;travelmode=walking">走回御堂筋線梅田站</a></div>
     </div></li>
   </ol>
 </section>
@@ -399,12 +402,13 @@ a{color:var(--qr)}
         <dl><dt class="ck">確認方向</dt><dd class="ck">月台站名牌上，箭頭指的下一站是「北浜」。寫「長堀橋」就是反方向</dd><dt>方向</dt><dd>天神橋筋六丁目・北千里 方面</dd><dt>下車</dt><dd>北浜 K14，第 1 站</dd></dl><div class="strip"><span class="on"><i>堺筋本町</i></span><span class="off"><i>北浜</i></span></div></div>
       <p class="tip">不想搭車的話，從南本町走到北浜約 20 分。</p>
       <div class="pay"><span class="ic">嗶 Suica ¥190</span></div>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=堺筋本町駅&amp;travelmode=walking">走到堺筋本町站</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=北浜駅+大阪&amp;travelmode=walking">不搭車，直接走到北浜</a></div>
     </div></li>
     <li class="step"><div class="t">11:00</div><div class="b">
       <span class="kind">咖啡</span><h3>MOTO COFFEE 北浜店（滿席改 NORTHSHORE）</h3>
       <p>出站往土佐堀川河邊走，店在河的南岸。</p>
       <div class="pay"><span class="cs">備現金</span></div>
-      <div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=MOTO+COFFEE+北浜">MOTO COFFEE 地圖</a></div>
+      <div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=MOTO+COFFEE+北浜">MOTO COFFEE 地圖</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=NORTHSHORE+北浜&amp;travelmode=walking">備案 NORTHSHORE</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=大阪市中央公会堂&amp;travelmode=walking">走到中央公會堂</a></div>
     </div></li>
     <li class="step"><div class="t">12:45</div><div class="b">
       <span class="kind">搭車</span><h3>淀屋橋 → 梅田</h3>
@@ -412,12 +416,14 @@ a{color:var(--qr)}
       <div class="ride" style="--c:#e5171f"><b class="nm"><span class="ln" style="--c:#e5171f">M</span>御堂筋線</b>
         <dl><dt class="ck">確認方向</dt><dd class="ck">月台站名牌上，箭頭指的下一站是「梅田」。寫「本町」就是反方向</dd><dt>方向</dt><dd>梅田・新大阪 方面</dd><dt>下車</dt><dd>梅田，第 1 站</dd></dl></div>
       <div class="pay"><span class="ic">嗶 Suica ¥190</span></div>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=淀屋橋駅&amp;travelmode=walking">走到淀屋橋站</a></div>
     </div></li>
     <li class="step"><div class="t">13:00</div><div class="b">
       <span class="kind">走路</span><h3>梅田各店的位置關係</h3>
       <ul><li><b>LUCUA／LUCUA 1100</b>：JR 大阪站的站體大樓，從梅田站北改札上來就是。</li><li><b>Grand Front 大阪</b>：JR 大阪站北側，過空橋。南館、北館相連，無印和茅乃舍都在這。</li><li><b>阪急百貨梅田本店</b>：JR 大阪站東南側，B1 是伴手禮。</li></ul>
       <div class="pay"><span class="cd">信用卡</span><span class="ic">Suica（多數店可）</span></div>
       <p class="tip">帶護照。同一家店當天滿 ¥5,000（未稅）可辦免稅。</p>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=LUCUA+1100+大阪&amp;travelmode=walking">LUCUA 1100</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=グランフロント大阪+南館&amp;travelmode=walking">Grand Front 大阪</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=阪急うめだ本店&amp;travelmode=walking">阪急百貨梅田本店</a></div>
     </div></li>
     <li class="step"><div class="t">晚上</div><div class="b">
       <span class="kind">搭車</span><h3>梅田 → 本町</h3>
@@ -463,7 +469,7 @@ a{color:var(--qr)}
       <p>出改札嗶 Suica，大阪到馬堀的車資一次扣（約 ¥1,200）。出站跟著「トロッコ亀岡駅」的牌子，沿鐵軌旁的路走 10 分。</p>
       <span class="sg">トロッコ亀岡駅</span>
       <div class="pay"><span class="ic">嗶 Suica（出站扣款）</span></div>
-      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=馬堀駅&amp;destination=トロッコ亀岡駅&amp;travelmode=walking">Google 地圖步行導航</a></div>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=トロッコ亀岡駅&amp;travelmode=walking">走到小火車龜岡站</a></div>
     </div></li>
     <li class="step"><div class="t">11:30</div><div class="b">
       <span class="kind">搭車</span><h3>嵯峨野 6 號 小火車龜岡 → 小火車嵯峨 11:56</h3>
@@ -473,6 +479,12 @@ a{color:var(--qr)}
       <p class="warn">只能用手機出示，印出來的紙不收。開啟時可能要輸入一次性密碼，所以手機要有網路、收得到信。</p>
       <p class="tip">行程寫「從竹林北側進入」。若想少走路，可在前一站「トロッコ嵐山」（約 11:50）下車，出站就是竹林北口；想先吃午餐就坐到終點嵯峨。</p>
     </div></li>
+    <li class="step"><div class="t">12:00<small>–15:30</small></div><div class="b">
+      <span class="kind">走路</span><h3>嵐山散步：竹林 → 渡月橋</h3>
+      <p>全程走路，沒有要搭車。每一段都可以直接開導航，從你當下的位置帶路。</p>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=嵐山+竹林の小径&amp;travelmode=walking">竹林小徑</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=野宮神社&amp;travelmode=walking">野宮神社</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=天龍寺&amp;travelmode=walking">天龍寺</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=渡月橋&amp;travelmode=walking">渡月橋</a></div>
+      <p class="tip">竹林夾在野宮神社和天龍寺北門之間。從小火車嵐山站出來是竹林北端，從嵯峨站走過去是南端，都走得到。</p>
+    </div></li>
     <li class="step"><div class="t">15:30<small>回程 A</small></div><div class="b">
       <span class="kind">搭車・最省，直接回大阪</span><h3>阪急嵐山 → 桂 → 大阪梅田 → 本町</h3>
       <p>行程最後在渡月橋。過橋往南走 8 分就是「阪急嵐山駅」（和 JR、嵐電是不同車站）。</p>
@@ -481,6 +493,7 @@ a{color:var(--qr)}
       <p class="warn">在桂站有兩個方向：「京都河原町方面」是往京都市區，「大阪梅田方面」才是回大阪。</p>
       <p>到「大阪梅田」後跟紅色 M 走到御堂筋線梅田站，なかもず方面 2 站回本町。</p>
       <div class="pay"><span class="ic">嗶 Suica 阪急 ¥410＋地鐵 ¥190</span></div>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=阪急嵐山駅&amp;travelmode=walking">走到阪急嵐山站</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=御堂筋線+梅田駅&amp;travelmode=walking">大阪梅田下車後走到御堂筋線</a></div>
     </div></li>
     <li class="step alt"><div class="t">15:30<small>回程 C</small></div><div class="b">
       <span class="kind">搭車・人在 JR 站附近時</span><h3>JR 嵯峨嵐山 → 京都 → 大阪 → 本町</h3>
@@ -490,6 +503,7 @@ a{color:var(--qr)}
         <dl><dt class="ck">確認方向</dt><dd class="ck">螢幕的種別是「新快速」。月台站名牌上，箭頭指的下一站是「西大路」。寫「山科」就是反方向</dd><dt>方向</dt><dd>大阪・三ノ宮・姫路 方面</dd><dt>下車</dt><dd>大阪，第 3 站，約 29 分</dd></dl><div class="strip"><span class="on"><i>京都</i></span><span><i>高槻</i></span><span><i>新大阪</i></span><span class="off"><i>大阪</i></span></div></div>
       <p>大阪站出「御堂筋口」，下樓搭御堂筋線なかもず方面 2 站回本町。</p>
       <div class="pay"><span class="ic">嗶 Suica JR ¥960＋地鐵 ¥190</span></div>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=JR嵯峨嵐山駅&amp;travelmode=walking">走到 JR 嵯峨嵐山站</a></div>
     </div></li>
     <li class="step alt"><div class="t">15:30<small>回程 B</small></div><div class="b">
       <span class="kind">搭車・先逛河原町</span><h3>阪急嵐山 → 桂 → 京都河原町 → 大阪梅田</h3>
@@ -515,6 +529,7 @@ a{color:var(--qr)}
       <div class="ride" style="--c:#814721"><b class="nm"><span class="ln" style="--c:#814721">K</span>堺筋線</b>
         <dl><dt class="ck">確認方向</dt><dd class="ck">月台站名牌上，箭頭指的下一站是「北浜」。寫「長堀橋」就是反方向</dd><dt>方向</dt><dd>天神橋筋六丁目・北千里 方面</dd><dt>下車</dt><dd>南森町 K13，第 2 站：北浜 → 南森町</dd></dl><div class="strip"><span class="on"><i>堺筋本町</i></span><span><i>北浜</i></span><span class="off"><i>南森町</i></span></div></div>
       <div class="pay"><span class="ic">嗶 Suica ¥190</span></div>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=堺筋本町駅&amp;travelmode=walking">走到堺筋本町站</a></div>
     </div></li>
     <li class="step"><div class="t">10:30</div><div class="b">
       <span class="kind">吃</span><h3>中村屋可樂餅 → Onigiri Pony Tail</h3>
@@ -529,23 +544,26 @@ a{color:var(--qr)}
       <p>日本橋站出來走地下街「なんばウォーク」往西 10 分到難波，再跟「南海線・なんばCITY」指標。</p>
       <span class="sg">なんばウォーク</span><span class="sg">南海線 なんばCITY</span>
       <div class="pay"><span class="ic">嗶 Suica ¥240</span></div>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=南森町駅&amp;travelmode=walking">走回南森町站</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=なんばCITY+南館&amp;travelmode=walking">日本橋下車後走到難波 CITY</a></div>
     </div></li>
     <li class="step"><div class="t">12:45</div><div class="b">
       <span class="kind">購物・走路</span><h3>難波 CITY 南館 → 難波 Parks → 心齋橋</h3>
       <p>難波 CITY 和 Parks 相連，都在南海難波站的樓下和南側。逛完往北走戎橋筋、心齋橋筋商店街，15 分到心齋橋 PARCO 和大丸。</p>
       <div class="pay"><span class="cd">信用卡</span><span class="ic">Suica</span></div>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=なんばパークス&amp;travelmode=walking">難波 Parks</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=心斎橋PARCO&amp;travelmode=walking">走到心齋橋 PARCO</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=大丸心斎橋店&amp;travelmode=walking">大丸心齋橋</a></div>
     </div></li>
     <li class="step"><div class="t">16:30</div><div class="b">
       <span class="kind">搭車</span><h3>心齋橋 → 本町（放東西）→ 再回心齋橋</h3>
       <div class="ride" style="--c:#e5171f"><b class="nm"><span class="ln" style="--c:#e5171f">M</span>御堂筋線</b>
         <dl><dt class="ck">確認方向</dt><dd class="ck">從心斎橋回本町：下一站是「本町」。從本町往難波：下一站是「心斎橋」</dd><dt>回民宿</dt><dd>梅田・新大阪 方面，本町是第 1 站</dd><dt>再出門</dt><dd>なんば・なかもず 方面，心斎橋第 1 站、なんば第 2 站</dd></dl></div>
       <div class="pay"><span class="ic">嗶 Suica 每趟 ¥190</span></div>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=御堂筋線+心斎橋駅&amp;travelmode=walking">走到心齋橋站</a></div>
     </div></li>
     <li class="step"><div class="t">19:15</div><div class="b">
       <span class="kind">吃</span><h3>NEXT□ 牡蠣白湯拉麵（難波千日前 9-12）</h3>
       <div class="pay"><span class="cd">信用卡</span><span class="ic">Suica</span></div>
       <p class="tip">這家不收現金。吃完走到道頓堀看固力果看板，再從「なんば」搭御堂筋線梅田方面 2 站回本町。</p>
-      <div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=NEXT+シカク+なんば">拉麵店地圖</a></div>
+      <div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=NEXT+シカク+なんば">拉麵店地圖</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=道頓堀グリコサイン&amp;travelmode=walking">走到固力果看板</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=御堂筋線+なんば駅&amp;travelmode=walking">走到御堂筋線難波站</a></div>
     </div></li>
   </ol>
 </section>
@@ -585,6 +603,7 @@ a{color:var(--qr)}
       <p>入口閘門掃 Studio Pass 的 QR。每個快速通關設施再掃 Express Pass 的 QR。兩種票各自一個 QR，兩個人各自一組。</p>
       <div class="pay"><span class="qr">手機 QR（KKday 憑證）</span></div>
       <p class="tip">出門前把所有 QR 截圖存相簿，園內網路常塞車。園內吃飯、買東西可刷卡，置物櫃要 ¥100 硬幣或 IC 卡。</p>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=ユニバーサル・スタジオ・ジャパン+メインゲート&amp;travelmode=walking">走到 USJ 大門</a></div>
     </div></li>
     <li class="step"><div class="t">回程</div><div class="b">
       <span class="kind">搭車</span><h3>Universal City → 西九条 → 大阪 → 本町</h3>
@@ -621,6 +640,7 @@ a{color:var(--qr)}
       <span class="kind">寄物・午餐</span><h3>天王寺站置物櫃 → MIO 或阿倍野午餐</h3>
       <p>JR 天王寺站改札外有大型置物櫃（コインロッカー）。大行李箱用的大格約 ¥700–900。</p>
       <div class="pay"><span class="ic">Suica（新型櫃）</span><span class="cs">¥100 硬幣</span></div>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=天王寺ミオ&amp;travelmode=walking">天王寺 MIO</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=JR天王寺駅+中央口&amp;travelmode=walking">走回 JR 天王寺站</a></div>
     </div></li>
     <li class="step"><div class="t">13:10</div><div class="b">
       <span class="kind">搭車</span><h3>JR 天王寺 → 熊取</h3>
@@ -774,6 +794,17 @@ th{font-size:12px;color:var(--mute);font-weight:700}
 
   <div class="tk"><h3>Suica 加值</h3>
     <ul><li>手機 Suica：錢包 App 裡直接用信用卡加值，隨時隨地。</li><li>現金加值：車站售票機（手機放在機器的感應盤上）、便利商店櫃檯、7-Eleven 的 ATM。</li><li>加值單位是 ¥1,000。餘額在錢包 App 或改札機螢幕上看得到。</li><li>每天交通花費大約 ¥400–1,500／人。12/14 京都那天約 ¥2,400，出門前先補到 ¥3,000。</li></ul>
+  </div>
+  <div class="tk"><h3>叫計程車的 App</h3>
+    <p>日本沒有 LINE TAXI（2018 年就停了，台灣那個只能在台灣用）。日本各家 App 叫來的都是一般計程車，照跳表計費，車資一樣，差別只在手續費。</p>
+    <div class="tw" style="margin:8px 0 0"><table>
+      <tr><th>App</th><th>App 手續費</th><th>備註</th></tr>
+      <tr><td>DiDi</td><td>免費</td><td>手續費最低</td></tr>
+      <tr><td>S.RIDE</td><td>免費</td><td>只有部分都府縣</td></tr>
+      <tr><td>GO</td><td>¥100（部分地區、車上付款時）</td><td>日本車最多</td></tr>
+      <tr><td>Uber</td><td>¥100（東京 23 區）</td><td>台灣帳號和信用卡可直接用</td></tr>
+    </table></div>
+    <ul><li>另有迎車費 ¥0–500，由計程車行決定，哪個 App 都一樣要付。</li><li>這趟只有三處可能搭計程車：12/09 澀谷、12/17 熊取站、12/18 旅館。澀谷站前有排班車，直接上車最快，不需要 App。</li><li>熊取和旅館在郊區，App 不一定叫得到車，以旅館接送或請旅館代叫為主。</li></ul>
   </div>
   <div class="tk"><h3>改札機叫了、門關起來</h3>
     <ul><li>餘額不足：改札旁的「精算機」或「チャージ機」補錢再嗶。</li><li>進站沒嗶到：找改札旁有人的窗口，把手機或卡交給站員處理。</li><li>手機沒電：手機 Suica 在關機後幾小時內通常還能嗶，但帶行動電源才保險。</li></ul>
