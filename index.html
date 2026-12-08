@@ -120,6 +120,21 @@ a{color:var(--qr)}
 .links a{font-size:13px;font-weight:700;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:4px 10px;background:var(--bg)}
 .links a::after{content:" ↗"}
 .alt{border-style:dashed}
+.strip{display:flex;flex-wrap:wrap;align-items:center;row-gap:5px;margin-top:8px;font-size:13px}
+.strip span{display:inline-flex;align-items:center}
+.strip span+span::before{content:"";width:12px;height:3px;background:var(--c,#555)}
+.strip i{font-style:normal;border:2px solid var(--c,#555);border-radius:999px;padding:0 8px;background:var(--card);white-space:nowrap}
+.strip .on i{font-weight:700}
+.strip .off i{background:var(--c,#555);color:#fff;font-weight:700}
+.strip .off i::after{content:" 下車"}
+.fl{margin-top:8px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.fl>div{display:grid;grid-template-columns:52px 1fr;border-bottom:1px solid var(--line)}
+.fl>div:last-child{border-bottom:0}
+.fl .lv{background:var(--sign);color:#fff;display:grid;place-items:center;font:700 13px/1.2 var(--num);text-align:center;padding:4px 2px}
+.fl .st{padding:6px 10px;font-size:13.5px;line-height:1.55}
+.fl em{font-style:normal;display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--accent);color:#fff;font:700 11px var(--num);margin-right:3px;vertical-align:1px}
+.flcap{font-size:12px;color:var(--mute);margin-top:4px}
+.links a.ph::before{content:"實景照片 ";font-weight:500;color:var(--mute)}
 </style>
 
 <main class="wrap">
@@ -136,37 +151,37 @@ a{color:var(--qr)}
     <li class="step"><div class="t">10:35<small>落地</small></div><div class="b">
       <span class="kind">走路</span><h3>入境 → 領行李 → 海關 → 1 樓入境大廳</h3>
       <p>出海關後就在 1F。抬頭找寫著「鉄道」的指標，搭手扶梯往下到 B1F。</p>
-      <span class="sg">鉄道 Railways</span><span class="sg">JR線・京成線</span>
+      <span class="sg">鉄道 Railways</span><span class="sg">JR線・京成線</span><div class="fl"><div><span class="lv">1F</span><span class="st"><em>1</em>出海關就是入境大廳。找「鉄道」往下的手扶梯或電梯</span></div><div><span class="lv">B1F</span><span class="st"><em>2</em>JR 櫃檯／售票機買 N'EX　<em>3</em>進 JR 改札（紅綠色招牌）</span></div><div><span class="lv">月台</span><span class="st"><em>4</em>再下樓到月台，照車廂號碼排隊</span></div></div><p class="flcap">站內樓層示意，數字是走的順序</p>
       <p class="tip">B1F 左右兩家公司：紅綠色招牌是 JR（你要的），藍色是京成（不要進）。</p>
     </div></li>
     <li class="step"><div class="t">11:15<small>左右</small></div><div class="b">
       <span class="kind">買票</span><h3>在 B1F 的 JR 櫃檯或售票機買成田特快 N'EX</h3>
-      <p>找「JR EAST Travel Service Center」或綠色的指定席售票機（可切中文）。跟櫃檯說或在機器選：</p>
+      <p>找「JR EAST Travel Service Center」（08:30–20:00）或綠色的指定席售票機（可切中文）。從 1F 的 A 區下來左轉、B 區下來右轉，櫃檯都在左手邊。跟櫃檯說或在機器選：</p>
       <ul><li>目的地 <b>渋谷 Shibuya</b>，成人 2 張，相鄰座</li><li>票種：乗車券＋指定席特急券（櫃檯會一次給齊）</li><li>每人 ¥3,330，兩人 ¥6,660</li></ul>
       <div class="pay"><span class="cd">信用卡</span><span class="cs">現金</span></div>
       <p class="tip">還沒有 Suica 的人，也在這裡處理（見下方「票券」分頁第 1 項）。N'EX 的特急券不能用 Suica 餘額直接嗶。</p>
-      <p class="tip">參考班次（以現場螢幕為準）：11:48 → 13:04／12:23 → 13:35／12:49 → 14:05</p>
+      <p class="tip">參考班次（以現場螢幕為準）：11:48 → 13:04／12:23 → 13:35／12:49 → 14:05</p><p class="tip">行李：N'EX 每節車廂門邊有大型行李架，不用預約、不用加錢。</p><div class="links"><a href="https://www.jreast.co.jp/multi/customer_support/service_center_narita_2nd3rd.html">JR 櫃檯位置（官方）</a></div>
     </div></li>
     <li class="step"><div class="t">11:48<small>或下一班</small></div><div class="b">
       <span class="kind">搭車</span><h3>進 JR 改札，搭 N'EX 到澀谷</h3>
       <p>把紙票插進改札機，<b>票會從前面吐出來，一定要拿走</b>，出站還要用。</p>
       <div class="ride" style="--c:#c8102e"><b class="nm"><span class="ln" style="--c:#c8102e">N'EX</span>成田エクスプレス</b>
-        <dl><dt>方向</dt><dd>東京・渋谷・新宿 方面</dd><dt>車廂</dt><dd>照票上的「◯号車」上車，地板有車廂號碼</dd><dt>下車</dt><dd>渋谷（品川的下一個大站，新宿的前一站）</dd><dt>時間</dt><dd>約 75 分</dd></dl></div>
+        <dl><dt>方向</dt><dd>東京・渋谷・新宿 方面</dd><dt>車廂</dt><dd>照票上的「◯号車」上車，地板有車廂號碼</dd><dt>下車</dt><dd>渋谷（品川的下一個大站，新宿的前一站）</dd><dt>時間</dt><dd>約 75 分</dd></dl><div class="strip"><span class="on"><i>空港第2ビル</i></span><span><i>東京</i></span><span><i>品川</i></span><span class="off"><i>渋谷</i></span></div></div>
       <p class="warn">列車在東京站會分成兩截，一截去新宿、一截去橫濱。坐在票上指定的車廂就不會錯，不要換車廂。</p>
       <div class="pay"><span class="pd">剛買的紙票</span></div>
     </div></li>
     <li class="step"><div class="t">13:04<small>左右</small></div><div class="b">
       <span class="kind">轉車・最容易迷路的一段</span><h3>澀谷站：JR 月台 → 地下的田園都市線</h3>
       <p>N'EX 停在 3・4 番線月台。下車後不要跟著人潮亂走，只認這兩塊牌子：</p>
-      <span class="sg">ハチ公改札</span><span class="sg">田園都市線・半蔵門線</span>
+      <span class="sg">ハチ公改札</span><span class="sg">田園都市線・半蔵門線</span><div class="fl"><div><span class="lv">JR<br>月台</span><span class="st"><em>1</em>N'EX 停 3 番線。找寫「ハチ公改札」的下樓樓梯或手扶梯</span></div><div><span class="lv">1F</span><span class="st"><em>2</em>ハチ公改札出站，紙票被收走　<em>3</em>出改札左轉到「ハチ公口」</span></div><div><span class="lv">地下</span><span class="st"><em>4</em>左手邊樓梯往下，看到綠色 DT 的東急改札，嗶 Suica</span></div><div><span class="lv">地下<br>月台</span><span class="st"><em>5</em>再下樓到 1 番線「中央林間方面」</span></div></div><p class="flcap">站內樓層示意，數字是走的順序</p>
       <ul><li>下樓到 1F，從「ハチ公改札」出站，紙票投進去會被收走。</li><li>出改札左轉往「ハチ公口」，左手邊有往地下的樓梯和手扶梯。</li><li>下到地下就會看到綠色 DT 標誌的東急改札。</li></ul>
       <p class="tip">行李大就找電梯，標示是「エレベーター」。走錯出口也別慌，回到地面找忠犬八公像，旁邊就有往地下的入口。</p>
-      <div class="links"><a href="https://www.tokyu.co.jp/railway/station/info/Pid=1.html">東急澀谷站構內圖</a></div>
+      <div class="links"><a class="ph" href="https://matcha-jp.com/jp/1166">JR 澀谷站各改札走法</a><a href="https://www.tokyu.co.jp/railway/station/info/Pid=1.html">東急澀谷站構內圖</a></div>
     </div></li>
     <li class="step"><div class="t">13:20<small>左右</small></div><div class="b">
       <span class="kind">搭車</span><h3>田園都市線 澀谷 → 三軒茶屋</h3>
       <div class="ride" style="--c:#00a040"><b class="nm"><span class="ln" style="--c:#00a040">DT</span>東急田園都市線</b>
-        <dl><dt>方向</dt><dd>中央林間 方面（通常 1 番線）</dd><dt>下車</dt><dd>三軒茶屋 DT03。急行是第 1 站，各停是第 2 站，哪一班都會停</dd><dt>時間</dt><dd>3–5 分</dd></dl></div>
+        <dl><dt>方向</dt><dd>中央林間 方面（通常 1 番線）</dd><dt>下車</dt><dd>三軒茶屋 DT03。急行是第 1 站，各停是第 2 站，哪一班都會停</dd><dt>時間</dt><dd>3–5 分</dd></dl><div class="strip"><span class="on"><i>渋谷</i></span><span><i>池尻大橋（急行不停）</i></span><span class="off"><i>三軒茶屋</i></span></div></div>
       <p class="warn">對面月台是半蔵門線「押上方面」，往市中心，不要上。</p>
       <div class="pay"><span class="ic">嗶 Suica 約 ¥180</span></div>
     </div></li>
@@ -235,7 +250,7 @@ a{color:var(--qr)}
     <li class="step"><div class="t">11:30</div><div class="b">
       <span class="kind">搭車</span><h3>三軒茶屋 → 澀谷</h3>
       <div class="ride" style="--c:#00a040"><b class="nm"><span class="ln" style="--c:#00a040">DT</span>東急田園都市線</b>
-        <dl><dt>方向</dt><dd>渋谷・押上 方面</dd><dt>下車</dt><dd>渋谷</dd></dl></div>
+        <dl><dt>方向</dt><dd>渋谷・押上 方面</dd><dt>下車</dt><dd>渋谷</dd></dl><div class="strip"><span class="on"><i>三軒茶屋</i></span><span><i>池尻大橋</i></span><span class="off"><i>渋谷</i></span></div></div>
       <div class="pay"><span class="ic">嗶 Suica 約 ¥180</span></div>
     </div></li>
     <li class="step"><div class="t">11:45</div><div class="b">
@@ -243,33 +258,33 @@ a{color:var(--qr)}
       <p>出東急改札，跟著綠色 JR 標誌往上走，從「ハチ公改札」進 JR。</p>
       <span class="sg">JR線</span><span class="sg">山手線 内回り 品川・東京方面</span>
       <div class="ride" style="--c:#80c241"><b class="nm"><span class="ln" style="--c:#80c241">JY</span>JR 山手線（黃綠色車）</b>
-        <dl><dt>方向</dt><dd>内回り 品川・東京 方面（通常 2 番線）</dd><dt>下車</dt><dd>品川，第 5 站：恵比寿 → 目黒 → 五反田 → 大崎 → 品川</dd><dt>時間</dt><dd>約 13 分</dd></dl></div>
+        <dl><dt>方向</dt><dd>内回り 品川・東京 方面（通常 2 番線）</dd><dt>下車</dt><dd>品川，第 5 站：恵比寿 → 目黒 → 五反田 → 大崎 → 品川</dd><dt>時間</dt><dd>約 13 分</dd></dl><div class="strip"><span class="on"><i>渋谷</i></span><span><i>恵比寿</i></span><span><i>目黒</i></span><span><i>五反田</i></span><span><i>大崎</i></span><span class="off"><i>品川</i></span></div></div>
       <p class="warn">「外回り 新宿・池袋方面」是反方向。上車前看月台牌子寫的下一站是「恵比寿」才對。</p>
       <div class="pay"><span class="ic">嗶 Suica（進站）</span></div>
     </div></li>
     <li class="step"><div class="t">12:15</div><div class="b">
       <span class="kind">轉車・關鍵</span><h3>品川：不出站，直接走新幹線轉乘口</h3>
       <p>下車上樓到大廳，找藍色的新幹線指標，走到站內的「新幹線のりかえ口」。</p>
-      <span class="sg">東海道新幹線</span><span class="sg">新幹線のりかえ口</span>
+      <span class="sg">東海道新幹線</span><span class="sg">新幹線のりかえ口</span><div class="fl"><div><span class="lv">1F</span><span class="st"><em>1</em>山手線在 1 番線下車，上樓</span></div><div><span class="lv">2F</span><span class="st"><em>2</em>大廳跟藍色「東海道新幹線」指標　<em>3</em>「新幹線のりかえ口」嗶 Suica。有北、南兩處，電梯只在南のりかえ口</span></div><div><span class="lv">1F</span><span class="st"><em>4</em>進去後下樓到 23 番線（名古屋・新大阪方面）</span></div></div><p class="flcap">站內樓層示意，數字是走的順序</p>
       <ul><li>在轉乘改札機<b>嗶同一張 Suica</b>，一人一張，一次過一個人。</li><li>澀谷到品川的車資（約 ¥210）這時從 Suica 扣掉，新幹線的錢不會再扣。</li><li>機器若吐出一張寫著座位的小紙條，拿走備查。</li></ul>
-      <p class="warn">不要從一般的「中央改札」「高輪口」「港南口」出站。出去了就要繞到外面的新幹線改札重進。</p>
+      <p class="warn">不要從一般的「中央改札」「北改札」出站。出去了就要繞到外面的新幹線改札重進。</p><div class="links"><a class="ph" href="https://wadattsu261.com/content/shinagawa-yamanoteline-shinkansen-transfer-information/">品川：山手線 → 新幹線</a></div>
       <div class="pay"><span class="ic">嗶 Suica</span><span class="pd">新幹線已在 Smart EX 付清</span></div>
     </div></li>
     <li class="step"><div class="t">13:07</div><div class="b">
       <span class="kind">搭車</span><h3>Nozomi 259 品川 → 新大阪</h3>
       <div class="ride" style="--c:#0050a0"><b class="nm"><span class="ln" style="--c:#0050a0">新幹線</span>のぞみ 259 号</b>
-        <dl><dt>月台</dt><dd>23・24 番線（名古屋・新大阪方面），以電子看板為準</dd><dt>車廂</dt><dd>照 App 的號車，月台地上有號碼</dd><dt>下車</dt><dd>新大阪 15:30。名古屋、京都之後就是</dd></dl></div>
-      <p class="tip">轉乘口裡面有便當店和廁所，12:50 前到月台。大行李（三邊合計超過 160 cm）要坐預約的特大行李座位，放在最後一排座位後方。</p>
+        <dl><dt>月台</dt><dd>品川 23 番線（時刻表登載），當天以電子看板為準</dd><dt>車廂</dt><dd>照 App 的號車，月台地上有號碼</dd><dt>下車</dt><dd>新大阪 15:30。名古屋、京都之後就是</dd></dl><div class="strip"><span class="on"><i>品川 13:07</i></span><span><i>新横浜</i></span><span><i>名古屋 14:39</i></span><span><i>京都 15:15</i></span><span class="off"><i>新大阪 15:30</i></span></div></div>
+      <p class="tip">轉乘口裡面有便當店和廁所，12:50 前到月台。</p><p class="warn">行李規定只有這一段要注意：行李箱長＋寬＋高超過 160 cm，必須事先訂「特大荷物スペースつき座席」（每節車廂最後一排，行李放椅背後面），訂了不加錢，沒訂被查到收 ¥1,000。160 cm 以內不用訂，放頭頂行李架或腳邊。細節見「票券準備」第 3 項。</p>
     </div></li>
     <li class="step"><div class="t">15:30</div><div class="b">
       <span class="kind">轉車</span><h3>新大阪：新幹線 → 地鐵御堂筋線</h3>
-      <p>出新幹線改札時再嗶一次 Suica（不扣錢）。全程跟著紅色 M 標誌走。</p>
-      <span class="sg">地下鉄 御堂筋線</span>
+      <p>出新幹線改札時再嗶一次 Suica（不扣錢）。全程跟「地下鉄 御堂筋線」指標走，約 10–15 分。這裡的地鐵月台在樓上，不在地下。</p>
+      <span class="sg">地下鉄 御堂筋線</span><div class="fl"><div><span class="lv">4F</span><span class="st"><em>1</em>新幹線在 22 番線下車，下樓</span></div><div><span class="lv">3F</span><span class="st"><em>2</em>從新幹線「中央口」或「南口」嗶 Suica 出站</span></div><div><span class="lv">2F</span><span class="st"><em>3</em>再下一層，沿指標直走穿過商店區　<em>4</em>御堂筋線「中改札」嗶 Suica</span></div><div><span class="lv">3F</span><span class="st"><em>5</em>上樓到月台，搭「なんば・天王寺・なかもず方面」</span></div></div><p class="flcap">站內樓層示意，數字是走的順序</p>
       <p class="warn">不要走「JR線のりかえ口」，那是轉 JR 在來線用的。你要的是離開 JR、去搭地鐵。</p>
       <div class="ride" style="--c:#e5171f"><b class="nm"><span class="ln" style="--c:#e5171f">M</span>Osaka Metro 御堂筋線（紅色）</b>
-        <dl><dt>方向</dt><dd>なんば・天王寺・なかもず 方面</dd><dt>下車</dt><dd>本町 M18，第 5 站：西中島南方 → 中津 → 梅田 → 淀屋橋 → 本町</dd><dt>時間</dt><dd>約 12 分</dd></dl></div>
+        <dl><dt>方向</dt><dd>なんば・天王寺・なかもず 方面</dd><dt>下車</dt><dd>本町 M18，第 5 站：西中島南方 → 中津 → 梅田 → 淀屋橋 → 本町</dd><dt>時間</dt><dd>約 12 分</dd></dl><div class="strip"><span class="on"><i>新大阪</i></span><span><i>西中島南方</i></span><span><i>中津</i></span><span><i>梅田</i></span><span><i>淀屋橋</i></span><span class="off"><i>本町</i></span></div></div>
       <div class="pay"><span class="ic">嗶 Suica ¥240</span></div>
-      <p class="tip">Suica 在大阪的地鐵、JR、阪急都能直接用，不用另外買 ICOCA。</p>
+      <p class="tip">Suica 在大阪的地鐵、JR、阪急都能直接用，不用另外買 ICOCA。</p><div class="links"><a class="ph" href="https://matcha-jp.com/jp/19711">新大阪站轉地鐵</a></div>
     </div></li>
     <li class="step"><div class="t">16:15</div><div class="b">
       <span class="kind">走路</span><h3>本町站 → 南本町民宿</h3>
@@ -298,12 +313,12 @@ a{color:var(--qr)}
     <li class="step"><div class="t">16:00</div><div class="b">
       <span class="kind">搭車</span><h3>本町 → 梅田</h3>
       <div class="ride" style="--c:#e5171f"><b class="nm"><span class="ln" style="--c:#e5171f">M</span>御堂筋線</b>
-        <dl><dt>方向</dt><dd>梅田・新大阪・箕面萱野 方面</dd><dt>下車</dt><dd>梅田 M16，第 2 站：淀屋橋 → 梅田</dd></dl></div>
+        <dl><dt>方向</dt><dd>梅田・新大阪・箕面萱野 方面</dd><dt>下車</dt><dd>梅田 M16，第 2 站：淀屋橋 → 梅田</dd></dl><div class="strip"><span class="on"><i>本町</i></span><span><i>淀屋橋</i></span><span class="off"><i>梅田</i></span></div></div>
       <div class="pay"><span class="ic">嗶 Suica ¥190</span></div>
     </div></li>
     <li class="step"><div class="t">16:20</div><div class="b">
       <span class="kind">走路</span><h3>梅田站 → 梅田藍天大廈</h3>
-      <p>從「北改札」出站，往 JR 大阪站、Grand Front 方向走，穿過車站北側後往西北，看得到兩棟相連的高樓就是。全程約 15 分。</p>
+      <p>全程約 10–15 分，一路往西北：</p><ul><li>御堂筋線「北改札」出站，上到地面往 Grand Front 大阪。</li><li>從 Grand Front 的南館和北館中間往西穿過去。</li><li>過馬路，穿過うめきた公園（Grand Green 大阪）。</li><li>再過一條大馬路「なにわ筋」，兩棟頂部相連的高樓就在眼前。</li></ul>
       <span class="sg">梅田スカイビル</span><span class="sg">空中庭園展望台</span>
       <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=梅田駅+御堂筋線&amp;destination=梅田スカイビル+空中庭園展望台&amp;travelmode=walking">Google 地圖步行導航</a></div>
     </div></li>
@@ -334,7 +349,7 @@ a{color:var(--qr)}
       <span class="kind">搭車</span><h3>堺筋本町 → 北浜</h3>
       <p>從民宿往東走到「堺筋本町」站（和本町站是不同站，地下有通道相連）。</p>
       <div class="ride" style="--c:#814721"><b class="nm"><span class="ln" style="--c:#814721">K</span>Osaka Metro 堺筋線（咖啡色）</b>
-        <dl><dt>方向</dt><dd>天神橋筋六丁目・北千里 方面</dd><dt>下車</dt><dd>北浜 K14，第 1 站</dd></dl></div>
+        <dl><dt>方向</dt><dd>天神橋筋六丁目・北千里 方面</dd><dt>下車</dt><dd>北浜 K14，第 1 站</dd></dl><div class="strip"><span class="on"><i>堺筋本町</i></span><span class="off"><i>北浜</i></span></div></div>
       <p class="tip">不想搭車的話，從南本町走到北浜約 20 分。</p>
       <div class="pay"><span class="ic">嗶 Suica ¥190</span></div>
     </div></li>
@@ -383,21 +398,21 @@ a{color:var(--qr)}
       <p>從御堂筋線「北改札」出來，正前方上去就是 JR 大阪站的「御堂筋口」，走路 5 分。</p>
       <span class="sg">JR線 大阪駅</span><span class="sg">JR京都線 京都・高槻方面</span>
       <div class="ride" style="--c:#0072bc"><b class="nm"><span class="ln" style="--c:#0072bc">A</span>JR 京都線「新快速」</b>
-        <dl><dt>目標班次</dt><dd>09:15 以前發車的新快速（約 15 分一班）</dd><dt>方向</dt><dd>京都・米原・長浜・敦賀 方面，月台看電子看板（多為 8 番線）</dd><dt>下車</dt><dd>京都，第 3 站：新大阪 → 高槻 → 京都</dd><dt>時間</dt><dd>約 29 分</dd></dl></div>
+        <dl><dt>目標班次</dt><dd>09:15 以前發車的新快速（約 15 分一班）</dd><dt>方向</dt><dd>京都・米原・長浜・敦賀 方面。京都線在 7–10 番のりば，哪一個看電子看板</dd><dt>下車</dt><dd>京都，第 3 站：新大阪 → 高槻 → 京都</dd><dt>時間</dt><dd>約 29 分</dd></dl><div class="strip"><span class="on"><i>大阪</i></span><span><i>新大阪</i></span><span><i>高槻</i></span><span class="off"><i>京都</i></span></div></div>
       <p class="warn">只搭寫「新快速」的車。「普通」每站停，要 45 分以上。新快速不用加錢，嗶 Suica 就能搭。</p>
       <div class="pay"><span class="ic">嗶 Suica（進站）</span></div>
     </div></li>
     <li class="step"><div class="t">09:45</div><div class="b">
       <span class="kind">轉車・站內不出改札</span><h3>京都站：換嵯峨野線</h3>
-      <p>下車後不要出站。往月台西端（列車前進方向的反側有指標）走，嵯峨野線的月台在最裡面的 31–33 番線，走路 5–7 分。</p>
+      <p>下車後不要出站。嵯峨野線在 31–33 番のりば，位置在車站最西北角，是 0 番月台往西延伸過去的地方，比其他月台遠很多，走 5–7 分。</p><div class="fl"><div><span class="lv">到站</span><span class="st"><em>1</em>從大阪來的新快速多停 2 番月台。上天橋或走地下通道</span></div><div><span class="lv">轉乘</span><span class="st"><em>2</em>一路跟「嵯峨野線 31〜33」指標，走到 3 字頭的月台為止</span></div><div><span class="lv">上車</span><span class="st"><em>3</em>32・33 番のりば。靠近入口的車廂最擠，往月台裡面走再上車</span></div></div><p class="flcap">京都站內動線示意</p>
       <span class="sg">嵯峨野線（山陰線）32・33番のりば</span>
       <div class="ride" style="--c:#7d5ba6"><b class="nm"><span class="ln" style="--c:#7d5ba6">E</span>JR 嵯峨野線「普通」</b>
-        <dl><dt>目標班次</dt><dd><b>09:57 發 亀岡行き</b> → 馬堀 10:22</dd><dt>備用</dt><dd>10:27 發 園部行き → 馬堀 10:52</dd><dt>最後底線</dt><dd>10:42 發 亀岡行き → 馬堀 11:07（很趕）</dd><dt>下車</dt><dd>馬堀，嵯峨嵐山、保津峡的下一站</dd></dl></div>
-      <p class="warn">兩種車不能搭：「快速」不停馬堀；「嵯峨嵐山行き」只開到半路。只搭「普通」的亀岡行き或園部行き。</p>
+        <dl><dt>目標班次</dt><dd><b>09:57 發 亀岡行き</b> → 馬堀 10:22</dd><dt>備用</dt><dd>10:27 發 園部行き → 馬堀 10:52</dd><dt>最後底線</dt><dd>10:42 發 亀岡行き → 馬堀 11:07（很趕）</dd><dt>下車</dt><dd>馬堀，嵯峨嵐山、保津峡的下一站</dd></dl><div class="strip"><span class="on"><i>京都 09:57</i></span><span><i>梅小路京都西</i></span><span><i>丹波口</i></span><span><i>二条</i></span><span><i>円町</i></span><span><i>花園</i></span><span><i>太秦</i></span><span><i>嵯峨嵐山</i></span><span><i>保津峡</i></span><span class="off"><i>馬堀 10:22</i></span></div></div>
+      <p class="warn">兩種車不能搭：「快速」不停馬堀；「嵯峨嵐山行き」只開到半路。只搭「普通」的亀岡行き或園部行き。</p><div class="links"><a href="https://kyoto.travel/tw/see-and-do/go_to_your_destination_smoothly_from_kyoto_station.html">京都站不迷路（京都觀光官方，中文附照片）</a></div>
     </div></li>
     <li class="step"><div class="t">10:22</div><div class="b">
       <span class="kind">走路</span><h3>JR 馬堀站 → 小火車龜岡站</h3>
-      <p>出改札嗶 Suica，大阪到馬堀的車資一次扣（約 ¥1,000–1,200）。出站跟著「トロッコ亀岡駅」的牌子，沿鐵軌旁的路走 10 分。</p>
+      <p>出改札嗶 Suica，大阪到馬堀的車資一次扣（約 ¥1,200）。出站跟著「トロッコ亀岡駅」的牌子，沿鐵軌旁的路走 10 分。</p>
       <span class="sg">トロッコ亀岡駅</span>
       <div class="pay"><span class="ic">嗶 Suica（出站扣款）</span></div>
       <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=馬堀駅&amp;destination=トロッコ亀岡駅&amp;travelmode=walking">Google 地圖步行導航</a></div>
@@ -405,25 +420,25 @@ a{color:var(--qr)}
     <li class="step"><div class="t">11:30</div><div class="b">
       <span class="kind">搭車</span><h3>嵯峨野 6 號 小火車龜岡 → 小火車嵯峨 11:56</h3>
       <p>打開 email 憑證裡的連結，顯示 E-ticket 畫面，在改札口給站員看。不用換紙票。車廂和座位寫在 E-ticket 上。</p>
-      <p data-priv="res1">預約編號在確認信裡，信件標題有「嵯峨野トロッコ列車」。</p>
+      <p data-priv="res1">預約編號在確認信裡，信件標題有「嵯峨野トロッコ列車」。</p><div class="ride" style="--c:#b5651d"><div class="strip"><span class="on"><i>トロッコ亀岡 11:30</i></span><span><i>トロッコ保津峡 11:42</i></span><span><i>トロッコ嵐山 約 11:50</i></span><span class="off"><i>トロッコ嵯峨 11:56</i></span></div></div>
       <div class="pay"><span class="qr">手機 E-ticket</span><span class="pd">已付款 ¥880／人</span></div>
       <p class="warn">只能用手機出示，印出來的紙不收。開啟時可能要輸入一次性密碼，所以手機要有網路、收得到信。</p>
-      <p class="tip">行程寫「從竹林北側進入」。若想少走路，可在前一站「トロッコ嵐山」11:53 下車，出站就是竹林北口；想先吃午餐就坐到終點嵯峨。</p>
+      <p class="tip">行程寫「從竹林北側進入」。若想少走路，可在前一站「トロッコ嵐山」（約 11:50）下車，出站就是竹林北口；想先吃午餐就坐到終點嵯峨。</p>
     </div></li>
     <li class="step"><div class="t">15:30<small>回程 A</small></div><div class="b">
       <span class="kind">搭車・直接回大阪</span><h3>JR 嵯峨嵐山 → 京都 → 大阪 → 本町</h3>
       <div class="ride" style="--c:#7d5ba6"><b class="nm"><span class="ln" style="--c:#7d5ba6">E</span>嵯峨野線 京都行き</b>
-        <dl><dt>下車</dt><dd>京都（終點），約 17 分，快速、普通都可</dd></dl></div>
+        <dl><dt>下車</dt><dd>京都（終點），約 17 分，快速、普通都可</dd></dl><div class="strip"><span class="on"><i>嵯峨嵐山</i></span><span><i>太秦</i></span><span><i>花園</i></span><span><i>円町</i></span><span><i>二条</i></span><span><i>丹波口</i></span><span><i>梅小路京都西</i></span><span class="off"><i>京都</i></span></div></div>
       <div class="ride" style="--c:#0072bc"><b class="nm"><span class="ln" style="--c:#0072bc">A</span>JR 京都線「新快速」</b>
-        <dl><dt>方向</dt><dd>大阪・三ノ宮・姫路 方面</dd><dt>下車</dt><dd>大阪，第 3 站，約 29 分</dd></dl></div>
+        <dl><dt>方向</dt><dd>大阪・三ノ宮・姫路 方面</dd><dt>下車</dt><dd>大阪，第 3 站，約 29 分</dd></dl><div class="strip"><span class="on"><i>京都</i></span><span><i>高槻</i></span><span><i>新大阪</i></span><span class="off"><i>大阪</i></span></div></div>
       <p>大阪站出「御堂筋口」，下樓搭御堂筋線なかもず方面 2 站回本町。</p>
-      <div class="pay"><span class="ic">嗶 Suica JR 約 ¥1,000＋地鐵 ¥190</span></div>
+      <div class="pay"><span class="ic">嗶 Suica JR ¥960＋地鐵 ¥190</span></div>
     </div></li>
     <li class="step alt"><div class="t">15:30<small>回程 B</small></div><div class="b">
       <span class="kind">搭車・先逛河原町</span><h3>阪急嵐山 → 桂 → 京都河原町 → 大阪梅田</h3>
       <p>過渡月橋往南走 8 分到「阪急嵐山駅」（和 JR、嵐電是不同車站）。</p>
       <div class="ride" style="--c:#7b1c2e"><b class="nm"><span class="ln" style="--c:#7b1c2e">HK</span>阪急嵐山線 → 京都線</b>
-        <dl><dt>第 1 段</dt><dd>嵐山 → 桂（終點，第 3 站）</dd><dt>第 2 段</dt><dd>桂換「京都河原町 方面」，坐到終點。¥240</dd><dt>回大阪</dt><dd>京都河原町搭「特急 大阪梅田行き」到終點，約 45 分，¥410</dd></dl></div>
+        <dl><dt>第 1 段</dt><dd>嵐山 → 桂（終點，第 3 站）</dd><dt>第 2 段</dt><dd>桂換「京都河原町 方面」，坐到終點。¥240</dd><dt>回大阪</dt><dd>京都河原町搭「特急 大阪梅田行き」到終點，約 45 分，¥410</dd></dl><div class="strip"><span class="on"><i>嵐山</i></span><span><i>松尾大社</i></span><span><i>上桂</i></span><span><i>桂（換車）</i></span><span class="off"><i>京都河原町</i></span></div></div>
       <p>到「大阪梅田」後跟著紅色 M 走到御堂筋線梅田站，なかもず方面 2 站回本町。</p>
       <div class="pay"><span class="ic">全程嗶 Suica</span></div>
     </div></li>
@@ -441,7 +456,7 @@ a{color:var(--qr)}
     <li class="step"><div class="t">10:00</div><div class="b">
       <span class="kind">搭車</span><h3>堺筋本町 → 南森町</h3>
       <div class="ride" style="--c:#814721"><b class="nm"><span class="ln" style="--c:#814721">K</span>堺筋線</b>
-        <dl><dt>方向</dt><dd>天神橋筋六丁目・北千里 方面</dd><dt>下車</dt><dd>南森町 K13，第 2 站：北浜 → 南森町</dd></dl></div>
+        <dl><dt>方向</dt><dd>天神橋筋六丁目・北千里 方面</dd><dt>下車</dt><dd>南森町 K13，第 2 站：北浜 → 南森町</dd></dl><div class="strip"><span class="on"><i>堺筋本町</i></span><span><i>北浜</i></span><span class="off"><i>南森町</i></span></div></div>
       <div class="pay"><span class="ic">嗶 Suica ¥190</span></div>
     </div></li>
     <li class="step"><div class="t">10:30</div><div class="b">
@@ -453,7 +468,7 @@ a{color:var(--qr)}
     <li class="step"><div class="t">12:00</div><div class="b">
       <span class="kind">搭車</span><h3>南森町 → 日本橋</h3>
       <div class="ride" style="--c:#814721"><b class="nm"><span class="ln" style="--c:#814721">K</span>堺筋線</b>
-        <dl><dt>方向</dt><dd>天下茶屋 方面</dd><dt>下車</dt><dd>日本橋 K17，第 4 站：北浜 → 堺筋本町 → 長堀橋 → 日本橋</dd></dl></div>
+        <dl><dt>方向</dt><dd>天下茶屋 方面</dd><dt>下車</dt><dd>日本橋 K17，第 4 站：北浜 → 堺筋本町 → 長堀橋 → 日本橋</dd></dl><div class="strip"><span class="on"><i>南森町</i></span><span><i>北浜</i></span><span><i>堺筋本町</i></span><span><i>長堀橋</i></span><span class="off"><i>日本橋</i></span></div></div>
       <p>日本橋站出來走地下街「なんばウォーク」往西 10 分到難波，再跟「南海線・なんばCITY」指標。</p>
       <span class="sg">なんばウォーク</span><span class="sg">南海線 なんばCITY</span>
       <div class="pay"><span class="ic">嗶 Suica ¥240</span></div>
@@ -490,21 +505,21 @@ a{color:var(--qr)}
       <span class="kind">搭車</span><h3>本町 → 弁天町</h3>
       <p>本町站內改搭綠色的中央線，不是平常的紅色御堂筋線。</p>
       <div class="ride" style="--c:#019a66"><b class="nm"><span class="ln" style="--c:#019a66">C</span>Osaka Metro 中央線（綠色）</b>
-        <dl><dt>方向</dt><dd>コスモスクエア・夢洲 方面</dd><dt>下車</dt><dd>弁天町 C13，第 3 站：阿波座 → 九条 → 弁天町</dd><dt>時間</dt><dd>約 8 分</dd></dl></div>
+        <dl><dt>方向</dt><dd>コスモスクエア・夢洲 方面</dd><dt>下車</dt><dd>弁天町 C13，第 3 站：阿波座 → 九条 → 弁天町</dd><dt>時間</dt><dd>約 8 分</dd></dl><div class="strip"><span class="on"><i>本町</i></span><span><i>阿波座</i></span><span><i>九条</i></span><span class="off"><i>弁天町</i></span></div></div>
       <div class="pay"><span class="ic">嗶 Suica ¥240</span></div>
     </div></li>
     <li class="step"><div class="t">06:50</div><div class="b">
       <span class="kind">轉車</span><h3>弁天町：地鐵 → JR 大阪環狀線</h3>
-      <p>出地鐵改札，跟著 JR 指標走連通道，進 JR 改札。</p>
+      <p>弁天町的地鐵月台在 JR 的上方，所以轉 JR 是往下走。從地鐵「東改札」（3F，寫著 JR 乗換え）出站，跟 JR 指標進 JR 改札。</p>
       <span class="sg">JR線 大阪環状線</span>
       <div class="ride" style="--c:#e60012"><b class="nm"><span class="ln" style="--c:#e60012">O</span>JR 大阪環狀線</b>
-        <dl><dt>方向</dt><dd>西九条・大阪 方面</dd><dt>下車</dt><dd>西九条，第 1 站，2 分鐘</dd></dl></div>
-      <p class="tip">若看板顯示「桜島行き」或「ユニバーサルシティ」，那班直接開進影城，不用在西九条換車。</p>
+        <dl><dt>方向</dt><dd>西九条・大阪 方面</dd><dt>下車</dt><dd>西九条，第 1 站，2 分鐘</dd></dl><div class="strip"><span class="on"><i>弁天町</i></span><span class="off"><i>西九条</i></span></div></div>
+      <p class="warn">JR 弁天町有兩個月台。早上要上「外回り 西九条・大阪方面」。和地鐵同一層直通的那個入口是「内回り 天王寺方面」的月台，方向相反，走到那裡就下樓換到對面。</p><p class="tip">若看板顯示「桜島行き」，那班直接開進影城，不用在西九条換車。</p>
     </div></li>
     <li class="step"><div class="t">07:00</div><div class="b">
       <span class="kind">轉車・同站換月台</span><h3>西九条 → Universal City</h3>
       <div class="ride" style="--c:#1b3f8f"><b class="nm"><span class="ln" style="--c:#1b3f8f">P</span>JR ゆめ咲線（桜島線）</b>
-        <dl><dt>方向</dt><dd>桜島行き。車身常有 USJ 彩繪</dd><dt>下車</dt><dd>ユニバーサルシティ，第 2 站：安治川口 → ユニバーサルシティ</dd></dl></div>
+        <dl><dt>方向</dt><dd>桜島行き。車身常有 USJ 彩繪</dd><dt>下車</dt><dd>ユニバーサルシティ，第 2 站：安治川口 → ユニバーサルシティ</dd></dl><div class="strip"><span class="on"><i>西九条</i></span><span><i>安治川口</i></span><span class="off"><i>ユニバーサルシティ</i></span></div></div>
       <p>出站只有一條路，跟著人潮走 5 分到園區大門。</p>
       <div class="pay"><span class="ic">嗶 Suica JR ¥180</span></div>
     </div></li>
@@ -516,7 +531,7 @@ a{color:var(--qr)}
     </div></li>
     <li class="step"><div class="t">回程</div><div class="b">
       <span class="kind">搭車</span><h3>Universal City → 西九条 → 弁天町 → 本町</h3>
-      <ul><li>ゆめ咲線到「西九条」（第 2 站）。</li><li>換環狀線「弁天町・天王寺 方面」1 站到弁天町。</li><li>換地鐵中央線「本町・森ノ宮 方面」，第 3 站本町。</li></ul>
+      <ul><li>ゆめ咲線到「西九条」（第 2 站）。</li><li>換環狀線「内回り 弁天町・天王寺 方面」1 站到弁天町。</li><li>弁天町的内回り月台有直通地鐵的改札（内回り口），出去就是地鐵東改札。搭中央線「本町・森ノ宮 方面」，第 3 站本町。</li></ul>
       <p class="tip">比較累的話改走：西九条換環狀線「大阪 方面」到大阪站，再搭御堂筋線 2 站回本町。多 5 分鐘，但少一次不熟的轉車。</p>
       <div class="pay"><span class="ic">嗶 Suica 合計 ¥420</span></div>
     </div></li>
@@ -534,7 +549,7 @@ a{color:var(--qr)}
     <li class="step"><div class="t">11:00</div><div class="b">
       <span class="kind">搭車</span><h3>本町 → 天王寺</h3>
       <div class="ride" style="--c:#e5171f"><b class="nm"><span class="ln" style="--c:#e5171f">M</span>御堂筋線</b>
-        <dl><dt>方向</dt><dd>なんば・天王寺・なかもず 方面</dd><dt>下車</dt><dd>天王寺 M23，第 5 站：心斎橋 → なんば → 大国町 → 動物園前 → 天王寺</dd></dl></div>
+        <dl><dt>方向</dt><dd>なんば・天王寺・なかもず 方面</dd><dt>下車</dt><dd>天王寺 M23，第 5 站：心斎橋 → なんば → 大国町 → 動物園前 → 天王寺</dd></dl><div class="strip"><span class="on"><i>本町</i></span><span><i>心斎橋</i></span><span><i>なんば</i></span><span><i>大国町</i></span><span><i>動物園前</i></span><span class="off"><i>天王寺</i></span></div></div>
       <div class="pay"><span class="ic">嗶 Suica ¥240</span></div>
     </div></li>
     <li class="step"><div class="t">11:30</div><div class="b">
@@ -546,9 +561,9 @@ a{color:var(--qr)}
       <span class="kind">搭車</span><h3>JR 天王寺 → 熊取</h3>
       <span class="sg">JR 阪和線 関西空港・和歌山方面</span>
       <div class="ride" style="--c:#f39800"><b class="nm"><span class="ln" style="--c:#f39800">R</span>JR 阪和線「快速」</b>
-        <dl><dt>能搭的車</dt><dd>快速、区間快速、関空快速、紀州路快速，都停熊取</dd><dt>方向</dt><dd>日根野・関西空港・和歌山 方面，月台看電子看板</dd><dt>下車</dt><dd>熊取，約 30 分</dd></dl></div>
-      <p class="warn">不要上特急「はるか」「くろしお」，要另外買特急券，也不停熊取。「普通」會停但要將近一小時。</p>
-      <div class="pay"><span class="ic">嗶 Suica 約 ¥500</span></div>
+        <dl><dt>能搭的車</dt><dd>快速、区間快速、関空快速、紀州路快速，都停熊取</dd><dt>方向</dt><dd>日根野・関西空港・和歌山 方面</dd><dt>月台</dt><dd>看改札內電子看板找最近一班。可能在 1–9 番（阪和線專用月台）或 15 番（從大阪開來的関空・紀州路快速）</dd><dt>下車</dt><dd>熊取，約 30–35 分</dd></dl></div>
+      <p class="warn">不要上特急「はるか」「くろしお」，要另外買特急券，也不停熊取。「普通」會停但要將近一小時。</p><p class="tip">関空快速和紀州路快速常連在一起開，到日根野才分開。熊取在日根野的前一站，所以坐哪一節車廂都可以。帶著大行李不用預約。</p>
+      <div class="pay"><span class="ic">嗶 Suica ¥580</span></div>
     </div></li>
     <li class="step"><div class="t">14:00</div><div class="b">
       <span class="kind">計程車</span><h3>熊取站 → 松葉温泉 滝の湯</h3>
@@ -620,11 +635,23 @@ th{font-size:12px;color:var(--mute);font-weight:700}
     <ol><li>找出每張 Suica 的 ID：<b>JE 開頭共 17 碼</b>。手機 Suica 在「錢包 → Suica → 右上 ⋯ → 發券資訊」或 Suica App 的 ⓘ；實體卡在背面右下角。</li><li>Smart EX App → 預約確認 → 這筆 12/11 的預約 → 「ICカードを指定する」→ 兩個座位各填一張。</li><li>畫面上兩個座位都顯示已指定才算完成。</li></ol>
     <p class="warn">兩個人只要有一個沒指定，就變成兩人都得去售票機領紙票。實體卡若後來加進 iPhone，ID 會換新，要回 Smart EX 重填。</p>
     <label class="chk"><input type="checkbox" id="c2">兩個座位都已指定 IC 卡</label>
-    <label class="chk"><input type="checkbox" id="c3">已預約特大行李座位（行李三邊合計超過 160 cm 才需要）</label>
-    <p class="tip">當天改札過不去的備案：到轉乘口旁的售票機或窗口領紙票。先投紙票，再嗶 Suica。</p>
+        <p class="tip">當天改札過不去的備案：到轉乘口旁的售票機或窗口領紙票。先投紙票，再嗶 Suica。</p>
   </div>
 
-  <div class="tk"><span class="when">12/14 11:30</span><h3>3. 嵯峨野小火車（已購）</h3>
+  <div class="tk"><span class="when">12/10 晚上前確認</span><h3>3. 行李要不要另外訂位</h3>
+    <p>只有 12/11 的新幹線有行李規定，其他車都不用管。</p>
+    <div class="tw" style="margin:8px 0 0"><table>
+      <tr><th>行李箱 長＋寬＋高</th><th>要做什麼</th></tr>
+      <tr><td>160 cm 以內</td><td>不用訂。放頭頂行李架或腳邊</td></tr>
+      <tr><td>超過 160、250 cm 以內</td><td>要訂「特大荷物スペースつき座席」，不加錢。沒訂被查到收 ¥1,000</td></tr>
+      <tr><td>超過 250 cm</td><td>不能帶上車</td></tr>
+    </table></div>
+    <ul><li>量法：含輪子和把手。常見 28 吋箱在 160 cm 上下，30 吋以上通常超過，請實際量。</li><li>已經買好票也能改：Smart EX App → 預約確認 → 變更 → 座位改選「特大荷物スペースつき座席」（每節車廂最後一排）。發車前變更不收手續費，但該種座位有限，越早改越好。</li><li>N'EX、新快速、阪和線、地鐵都沒有行李預約制度。N'EX 門邊有行李架。</li></ul>
+    <label class="chk"><input type="checkbox" id="c3">兩個行李箱都量過；超過 160 cm 的已改成特大行李座位</label>
+    <div class="links"><a href="https://railway.jr-central.co.jp/oversized-baggage/">JR 東海行李規定（官方）</a></div>
+  </div>
+
+  <div class="tk"><span class="when">12/14 11:30</span><h3>4. 嵯峨野小火車（已購）</h3>
     <p>亀岡駅 → 嵯峨駅／嵐山駅，嵯峨野 6 號，成人 2 張。</p>
     <p data-priv="res2">預約編號和憑證連結都在確認信裡。</p>
     <ul><li>用法：打開確認信裡的憑證連結 → 顯示 E-ticket → 在小火車龜岡站改札給站員看。不用換票。</li><li>只收手機畫面，不收列印。開啟時可能要一次性密碼。</li><li>座位號碼在 E-ticket 上，兩人是否相鄰先看一下。</li></ul>
@@ -632,22 +659,22 @@ th{font-size:12px;color:var(--mute);font-weight:700}
     <label class="chk"><input type="checkbox" id="c5">確認信加星號／釘選，當天找得到</label>
   </div>
 
-  <div class="tk"><span class="when">12/12 傍晚</span><h3>4. 梅田空中庭園</h3>
+  <div class="tk"><span class="when">12/12 傍晚</span><h3>5. 梅田空中庭園</h3>
     <p>週六夕陽時段建議先買日期指定票，39F 入口出示手機 QR。沒買到也能現場刷卡買，只是要排隊。</p>
     <label class="chk"><input type="checkbox" id="c6">已買票並截圖 QR</label>
   </div>
 
-  <div class="tk"><span class="when">12/16</span><h3>5. USJ 入場券＋Express Pass 8</h3>
+  <div class="tk"><span class="when">12/16</span><h3>6. USJ 入場券＋Express Pass 8</h3>
     <p>兩人各有兩種 QR：入場用的 Studio Pass、各設施用的 Express Pass。核對日期是 12/16、各設施的指定時段。</p>
     <label class="chk"><input type="checkbox" id="c7">四個 QR 都截圖存相簿</label>
   </div>
 
-  <div class="tk"><span class="when">12/10 前</span><h3>6. 溫泉旅館的兩趟車</h3>
+  <div class="tk"><span class="when">12/10 前</span><h3>7. 溫泉旅館的兩趟車</h3>
     <label class="chk"><input type="checkbox" id="c8">問旅館：12/17 14:00 熊取站能否接送，或給計程車行電話</label>
     <label class="chk"><input type="checkbox" id="c9">請旅館代訂 12/18 11:00 往關西機場的計程車，問清楚總價和付款方式</label>
   </div>
 
-  <div class="tk"><span class="when">隨身</span><h3>7. 現金</h3>
+  <div class="tk"><span class="when">隨身</span><h3>8. 現金</h3>
     <p>兩人合計帶 ¥30,000–40,000 現金就夠。用現金的地方：北浜咖啡、天神橋小吃、兩趟計程車、舊型置物櫃。其他幾乎都能刷卡或嗶 Suica。</p>
   </div>
 </section>
@@ -705,7 +732,7 @@ th{font-size:12px;color:var(--mute);font-weight:700}
       <tr><td><b>出口／北口／中央口</b></td><td>出口名稱，照字找</td></tr>
     </table></div>
   </div>
-  <p class="tip">班次和票價於 2026/12/07 查核。臨時停駛或誤點以車站螢幕和 Google 地圖為準。</p>
+  <p class="tip">班次、票價和站內動線於 2026/12/08 重新查核。臨時停駛或誤點以車站螢幕和 Google 地圖為準。</p>
 </section>
 </main>
 
@@ -774,7 +801,9 @@ body:not(.js) .tabs{display:none}
     return decrypt(pw).then(function(d){apply(d);store('jp-pw',pw);msg.textContent='';},
       function(){if(!quiet)msg.textContent='密碼不對，再試一次。';else{try{localStorage.removeItem('jp-pw');}catch(e){}}});
   }
-  if(ENC&&window.crypto&&crypto.subtle){
+  var PRE=/*PRE*/null/*PRE*/;
+  if(PRE){apply(PRE);}
+  else if(ENC&&window.crypto&&crypto.subtle){
     lb.hidden=false;
     lb.addEventListener('click',function(){
       if(unlocked){try{localStorage.removeItem('jp-pw');}catch(e){} location.reload();return;}
